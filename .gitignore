@@ -1,0 +1,34 @@
+# ============ 隐私：绝不上传 ============
+# 对话记忆（含个人信息），严禁提交
+.workbuddy/
+
+# 运行时用户数据（功德记录/窗口设置，程序首次运行会自动重建）
+data/
+
+# ============ Python ============
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ============ 打包产物 ============
+build/
+build_old_*/
+dist/
+
+# ============ 调试/测试残留 ============
+_调试脚本备份_20260824/
+# 废弃的皮肤副本（与 skins/ 逐字节相同）
+src/skins_new/
+bench_click*.py
+verify_live.py
+watch_exe.py
+clean_watch.py
+diag_click.py
+bench_click_log.txt
+src/test_snapshot.py
+src/snapshot.png
+
+# ============ 系统文件 ============
+Thumbs.db
+.DS_Store
